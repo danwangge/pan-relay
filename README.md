@@ -189,19 +189,6 @@ X-API-Key: your_transfer_key
 
 > 📖 详细的多账号配置步骤、完整抓包图文教程与故障自愈机制，详见 [网盘多账号池配置指南](docs/account_pool_guide.md)。
 
----
-
-## 📩 联系作者
-
-如果您在安装、使用过程中遇到问题，或有交流与定制需求，请通过以下方式联系：
-
-* **微信**：csdnxr
-* **QQ**：294323976
-* **邮箱**：leoucmao@gmail.com
-* **Bug反馈**：[GitHub Issues](https://github.com/ucmao/兔兔/issues)
-
----
-
 ## ⚖️ 开源协议 & 免责声明
 
 1. 本项目基于 **[MIT LICENSE](LICENSE)** 协议开源。
