@@ -84,7 +84,7 @@
 
 ```bash
 # 1. 克隆代码并进入目录
-git clone https://github.com/ucmao/兔兔.git
+git clone git@github.com:danwangge/pan-relay.git
 cd 兔兔
 
 # 2. 启动服务（自动构建镜像，数据持久化挂载至本地 ./data 目录）
