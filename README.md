@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="static/images/hero_search_top.webp" width="480" height="auto" alt="Pan-Relay Logo">
+<img src="static/images/hero_search_top.webp" width="480" height="auto" alt="兔兔 Logo">
 
 **基于 Python 的多网盘聚合与自动化变现管理系统**
 
@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="#-交流群">交流群</a> •
-  <a href="#-为什么需要-pan-relay">核心价值</a> •
+  <a href="#-为什么需要-兔兔">核心价值</a> •
   <a href="#-支持的网盘矩阵">支持网盘</a> •
   <a href="#-部署指南">部署指南</a> •
   <a href="#-开放-rest-api-与无头部署">开放 API</a> •
@@ -16,7 +16,7 @@
   <a href="#-联系作者">联系作者</a>
 </p>
 
-Pan-Relay 是一款专为网盘推广员、资源站长打造的**全自动化收益与聚合分发系统**。
+兔兔 是一款专为网盘推广员、资源站长打造的**全自动化收益与聚合分发系统**。
 
 通过“资源聚合 → 智能号池调度 → 自动转存 → 换链变现 → 优先分发”全链路闭环，将全网外部公开资源高效转换为您的专属收益链接，成倍放大拉新与转存收益。
 
@@ -24,7 +24,7 @@ Pan-Relay 是一款专为网盘推广员、资源站长打造的**全自动化�
 
 <div id="-交流群">
   <img src="static/images/wechat-qrcode.jpg" width="180" alt="微信交流二维码"><br>
-  <sub>💬 <b>扫码添加作者微信</b>（备注 <code>pan-relay</code> 拉你入群交流）</sub>
+  <sub>💬 <b>扫码添加作者微信</b>（备注 <code>兔兔</code> 拉你入群交流）</sub>
 </div>
 
 </div>
@@ -33,7 +33,7 @@ Pan-Relay 是一款专为网盘推广员、资源站长打造的**全自动化�
 
 ## 🎨 三套前台模板
 
-Pan-Relay 提供三套可选前台模板，预览如下：
+兔兔 提供三套可选前台模板，预览如下：
 
 | 经典聚合风 | 极光双模风 | 影视精选风 |
 | :---: | :---: | :---: |
@@ -41,13 +41,13 @@ Pan-Relay 提供三套可选前台模板，预览如下：
 
 ---
 
-## 💡 为什么需要 Pan-Relay？
+## 💡 为什么需要 兔兔？
 
 网盘推广、资源站运营和社群服务常受人工转存换链、资源广告污染，以及账号容量和风控限制。外链失效难以及时发现，系统缺少开放 API 也让业务集成变得困难。
 
 ---
 
-### 🎯 Pan-Relay 的破局方案（变现与转存闭环）
+### 🎯 兔兔 的破局方案（变现与转存闭环）
 
 * **企业级多账号池调度**：已接入**夸克网盘、百度网盘、阿里云盘、UC网盘、迅雷网盘、光鸭云盘、悟空网盘、移动云盘** 8 大主流网盘，支持无限添加子账号，内置加权轮询负载均衡、容量熔断、自动故障转移与后台静默保活。
 * **自动化转存与净网植入**：
@@ -90,8 +90,8 @@ Pan-Relay 提供三套可选前台模板，预览如下：
 
 ```bash
 # 1. 克隆代码并进入目录
-git clone https://github.com/ucmao/pan-relay.git
-cd pan-relay
+git clone https://github.com/ucmao/兔兔.git
+cd 兔兔
 
 # 2. 启动服务（自动构建镜像，数据持久化挂载至本地 ./data 目录）
 docker compose up -d --build
@@ -133,7 +133,7 @@ python app.py
 
 ## 🔌 开放 REST API 与无头部署
 
-针对需要接入自定义机器人、小程序、APP 的开发者，`pan-relay` 提供了完善的管理后台开关与标准化 `/api/v1` REST API。
+针对需要接入自定义机器人、小程序、APP 的开发者，`兔兔` 提供了完善的管理后台开关与标准化 `/api/v1` REST API。
 
 ```bash
 # 步骤 1 (推荐 / 前端首选): SSE 实时流式响应接口 (0 等待，即时推流避免卡顿)
@@ -198,7 +198,7 @@ X-API-Key: your_transfer_key
 * **微信**：csdnxr
 * **QQ**：294323976
 * **邮箱**：leoucmao@gmail.com
-* **Bug反馈**：[GitHub Issues](https://github.com/ucmao/pan-relay/issues)
+* **Bug反馈**：[GitHub Issues](https://github.com/ucmao/兔兔/issues)
 
 ---
 
